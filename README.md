@@ -1,3 +1,4 @@
 # ml-project-premium-prediction
-Developed a machine learning regression model to accurately forecast individual health insurance premiums (a key risk assessment metric) using Python (Scikit-learn) and financial/health parametersv
+Develop a high-accuracy predictive model to estimate healthcare premiums based on factors such as age, smoking habits, BMI, and medical history. Integrate the model into a Streamlit application for client use in making predictions.
+
 
